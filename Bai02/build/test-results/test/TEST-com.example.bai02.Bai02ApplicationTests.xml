@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai02.Bai02ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-19T01:26:21.370Z" hostname="MSI" time="1.839">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.bai02.Bai02ApplicationTests" time="0.435"/>
+  <system-out><![CDATA[08:26:21.511 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai02.Bai02ApplicationTests]: Bai02ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+08:26:21.581 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai02.Bai02Application for test class com.example.bai02.Bai02ApplicationTests
+08:26:21.641 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai02.Bai02ApplicationTests]: Bai02ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+08:26:21.642 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai02.Bai02Application for test class com.example.bai02.Bai02ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-19T08:26:21.895+07:00  INFO 33040 --- [Bai02_Ss04] [    Test worker] c.example.bai02.Bai02ApplicationTests    : Starting Bai02ApplicationTests using Java 17.0.18 with PID 33040 (started by ADMIN in D:\Java_211\Ss04\Bai02)
+2026-05-19T08:26:21.896+07:00  INFO 33040 --- [Bai02_Ss04] [    Test worker] c.example.bai02.Bai02ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-05-19T08:26:22.763+07:00  INFO 33040 --- [Bai02_Ss04] [    Test worker] c.example.bai02.Bai02ApplicationTests    : Started Bai02ApplicationTests in 1.071 seconds (process running for 2.076)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
